@@ -1,6 +1,6 @@
 [package]
 name = "matching"
-version = "0.1.0"
+version = "0.2.0"
 description = "Terminal matching game"
 authors = ["Shlomo Ballew <gavib18@gmail.com>"]
 license = "MIT"
@@ -12,6 +12,7 @@ futures = "0.3.31"
 ratatui = "0.29.0"
 tokio = { version = "1.40.0", features = ["full"] }
 color-eyre = "0.6.3"
+rand = "0.9.2"
 
 # Read the optimization guideline for more details: https://ratatui.rs/recipes/apps/release-your-app/#optimizations
 [profile.release]
